@@ -1,16 +1,81 @@
-## Hi there 👋
 
-<!--
-**sruthisaravanakumar01-cyber/sruthisaravanakumar01-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Sruthi S.</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">AI & Data Science Student | Aspiring Data Analyst & AI/ML Developer</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Building real-world projects and exploring technology 🚀
+</p>
+
+---
+
+## 👩‍💻 About Me
+
+- 🎓 B.Tech Artificial Intelligence and Data Science Student
+- 📊 Interested in Data Analytics and Data Science
+- 🤖 Exploring Machine Learning and Artificial Intelligence
+- 💻 Developing web applications using React
+- 🌱 Currently improving my Python, SQL and problem-solving skills
+- 🎯 Goal: Become a Data Analyst and AI/ML Developer
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- Python
+- Java
+- JavaScript
+- SQL
+
+**Web Development**
+- HTML
+- CSS
+- React
+- Vite
+
+**Data & AI**
+- Machine Learning
+- Deep Learning
+- Pandas
+- NumPy
+- TensorFlow
+- Microsoft Excel
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+- Streamlit
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Technology |
+|---|---|---|
+| VELORA E-commerce | Online shopping website | React |
+| UPI Scam Shield | UPI scam detection project | Python |
+| Brain Tumor Classification | Medical image classification | Deep Learning |
+| Diabetes Prediction | Diabetes prediction system | Machine Learning |
+| IMDB Sentiment Analysis | Movie review classification | LSTM |
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sruthisaravanakumar01-cyber&show_icons=true&theme=tokyonight" width="48%" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+- GitHub: [@sruthisaravanakumar01-cyber](https://github.com/sruthisaravanakumar01-cyber)
+
+---
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>

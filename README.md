@@ -43,6 +43,15 @@
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
+
+## 📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=sruthisaravanakumar01-cyber&show_icons=true&theme=tokyonight" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sruthisaravanakumar01-cyber&layout=compact&theme=tokyonight" height="170"/>
+</p>
+
+
 ## 🚀 Featured Projects
 
 | Project | Description | Technology |

@@ -20,35 +20,28 @@
 
 ---
 
-## 🛠️ Technical Skills
 
-**Programming Languages**
-- Python
-- Java
-- JavaScript
-- SQL
+## 🛠️ Tech Stack
 
-**Web Development**
-- HTML
-- CSS
-- React
-- Vite
+### Programming Languages
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,js" />
+</p>
 
-**Data & AI**
-- Machine Learning
-- Deep Learning
-- Pandas
-- NumPy
-- TensorFlow
-- Microsoft Excel
+### Web Development
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,vite" />
+</p>
 
-**Tools**
-- Git
-- GitHub
-- VS Code
-- Streamlit
+### Data Science & Machine Learning
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow" />
+</p>
 
----
+### Tools & Platforms
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
 ## 🚀 Featured Projects
 
